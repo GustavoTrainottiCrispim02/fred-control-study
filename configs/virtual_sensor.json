@@ -1,0 +1,20 @@
+{
+  "stage": "optional fixed-design virtual-sensor extension; separate from frozen 05",
+  "duration_s": 24.0, "dt_s": 0.02, "control_period_s": 0.1, "sensor_period_s": 0.1,
+  "stale_after_s": 0.4, "maximum_prediction_age_s": 1.0, "correction_gain": 0.5,
+  "flow_segments": [[4.0, 10.0, 1.15], [14.0, 20.0, 0.90]],
+  "flow_jitter_relative_std": 0.005, "flow_block_s": 0.5,
+  "probe_command_ratios": [[0.0, 1.0], [6.0, 1.10], [15.0, 0.95]],
+  "estimation_window_s": [2.0, 24.0],
+  "seeds": [6301, 6302, 6303, 6304, 6305, 6306],
+  "scenarios": [
+    {"name": "nominal", "noise_ratio": 0.02, "delay_s": 0.2, "plant_overrides": {}},
+    {"name": "burst", "noise_ratio": 0.02, "delay_s": 0.2, "plant_overrides": {}, "burst_s": [8.0, 9.5]},
+    {"name": "mismatch", "noise_ratio": 0.02, "delay_s": 0.4, "plant_overrides": {"tau_v_s": 0.5, "tau_d_s": 3.0, "actuator_deadband_m_s": 0.0025}, "burst_s": [8.0, 9.5]},
+    {"name": "over_age", "noise_ratio": 0.02, "delay_s": 0.6, "plant_overrides": {}}
+  ],
+  "development": {"duration_s": 12.0, "seeds": [6101, 6102], "flow_segments": [[3.0, 8.0, 1.10]], "noise_ratio": 0.01, "delay_s": 0.2},
+  "policies": ["raw_PI", "hold_PI", "model_PI"],
+  "controller_retuned": false,
+  "provenance": "All new values are analyst assumptions fixed before comparison. No learned fit, hyperparameter search or physical calibration. Core 05 remains unchanged."
+}

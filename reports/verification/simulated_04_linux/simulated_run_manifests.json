@@ -1,0 +1,2395 @@
+[
+  {
+    "run_id": "dev04_clean_4101_tau0.0",
+    "scenario": "clean",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "ba608f00fac6a514ad979d5358898fc42e6eb857e6f1e0c62884ed8b55bf3374",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:11.178362+00:00",
+    "runtime_s": 0.1668084920002002,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_clean_4101_tau0.2",
+    "scenario": "clean",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "4c9e023bd22e20b63aa812c1a9f383552d594f7076cecc969cd9329c9a271c17",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:11.358047+00:00",
+    "runtime_s": 0.17494013600025937,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4101_tau0.0",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "bfbb8420b73f2b683175961bef8ab126891f54a311b974fd1ce6f79001722af7",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "9dfe14698748179fc13fbfc90483eeef1af4bb082b648d6e29863e369a9923fb",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:11.595888+00:00",
+    "runtime_s": 0.2283836689994132,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4101_tau0.2",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "bfbb8420b73f2b683175961bef8ab126891f54a311b974fd1ce6f79001722af7",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "05e9e18d7db758dc83b26608dae8696b382e5193865b20caf75000ecb7dd7d83",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:11.765124+00:00",
+    "runtime_s": 0.1642512339994937,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4102_tau0.0",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4102,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4102,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4102,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "75bf18cd4fd3c271cff770355a6305e3608dcad24da44fd1b8108b97792a7c7e",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "c53fc76336e077f6f46ab0963e6a7705d04109ef9a5307e55731bab09d9746dd",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:11.934714+00:00",
+    "runtime_s": 0.1652517540005647,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4102_tau0.2",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4102,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4102,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4102,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "75bf18cd4fd3c271cff770355a6305e3608dcad24da44fd1b8108b97792a7c7e",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "8d3ce6899cd459c5d89f144d5dde0b7ae580bfb202b3135fa6b355e3dc8037f0",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:12.138102+00:00",
+    "runtime_s": 0.19838509399960458,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4103_tau0.0",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4103,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4103,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4103,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "e42750f98dab5f44334094e2938f349fbb19b3f068a8e6d69e00bfae7bd8bd2d",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "8dd5c67a54210f40707d158f7f9a0e682792a1c74b4f25aedc2de1d35e584e32",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:12.334193+00:00",
+    "runtime_s": 0.18577218799964612,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4103_tau0.2",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4103,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4103,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4103,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "e42750f98dab5f44334094e2938f349fbb19b3f068a8e6d69e00bfae7bd8bd2d",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "e3e1635f2efe45be607a16b247904ce97a69b6965785400160073aa4e88be429",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:12.535879+00:00",
+    "runtime_s": 0.19594814400079485,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_delay_4101_tau0.0",
+    "scenario": "delay",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "ee583795f3a0ae68535c05abc8e5e8b104b7d58fb5cceac0c2c3395c3eeee0ce",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:12.740911+00:00",
+    "runtime_s": 0.19884292999995523,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_delay_4101_tau0.2",
+    "scenario": "delay",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "70197bf020da5bb43bd2c8265b8541085b60aa3c233addc2a9b7771610e82ef2",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:12.943077+00:00",
+    "runtime_s": 0.1965939409992643,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_isolated_loss_4101_tau0.0",
+    "scenario": "isolated_loss",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "33269ff86286dd23955e060e8a337f1946d479f19f69a1b7f57f57b4999184cb",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "aae8f5591d723dd3a2aa172c5525bb1f4792337a623718f19e05141821e93fac",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:13.188584+00:00",
+    "runtime_s": 0.23822579999978188,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_isolated_loss_4101_tau0.2",
+    "scenario": "isolated_loss",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "33269ff86286dd23955e060e8a337f1946d479f19f69a1b7f57f57b4999184cb",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "2abc67f9da375fb1d2309884e184df2ecd69797c4e78d00e4940ba7c3dca2203",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:13.448073+00:00",
+    "runtime_s": 0.24276390300019557,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_burst_loss_4101_tau0.0",
+    "scenario": "burst_loss",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "c875fc2081f4b3c56094f37c817fbdadc5653d56d43c7b3dc5178afb42f3bbc2",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "76e89df853cdf7e6203b935f94876c8120e5e82f6ab4c67d88a50a228ebef5fc",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:13.639907+00:00",
+    "runtime_s": 0.1820771410002635,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_burst_loss_4101_tau0.2",
+    "scenario": "burst_loss",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "c875fc2081f4b3c56094f37c817fbdadc5653d56d43c7b3dc5178afb42f3bbc2",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "ebcfbb626ee247b73bcebe8abbc143c01c0ef1149a95695db44376aaa259677f",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:13.872799+00:00",
+    "runtime_s": 0.22590595099973143,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4101_tau0.0",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d2ba14f141611332da6ca89db82d285750cc3e136afc777264f58e565b2e5562",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "d35bd544c4901a28161126d58d61b07fa8cd738a087f238945273453f1d5c9c5",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:14.141193+00:00",
+    "runtime_s": 0.25785915200049203,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4101_tau0.2",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d2ba14f141611332da6ca89db82d285750cc3e136afc777264f58e565b2e5562",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "baf0e0a43576e77793f5d2c99473fadbb33801675ef47df043c4aeba03ad8ec0",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:14.334179+00:00",
+    "runtime_s": 0.17898973699993803,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4102_tau0.0",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4102,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4102,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4102,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "a9f33e06ad6c94bc83128529aebc1d3efffdbdc09ec9581be85a2a180310206c",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "cf000e9c3755a9a8bd42f51785a591174ffc8218bf7b1c5009e1d6dc3d1aa24d",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:14.518435+00:00",
+    "runtime_s": 0.17552555700058292,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4102_tau0.2",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4102,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4102,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4102,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "a9f33e06ad6c94bc83128529aebc1d3efffdbdc09ec9581be85a2a180310206c",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "1dc0b8c63f22ba6c72e0bff99cdf5861f88f752bf280c35ed23fb32b0a9da95b",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:14.693539+00:00",
+    "runtime_s": 0.16924216899951716,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4103_tau0.0",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4103,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4103,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4103,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "7587b8bb8b61c71ec6272b792b4926f17a4069acb527e053422ac0e29e8ba389",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "1fb2a4657c87101cca67c5f62db329ffe2959389e8d0dc41963f4f2d26f08945",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:14.848868+00:00",
+    "runtime_s": 0.14985964800052898,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_combined_4103_tau0.2",
+    "scenario": "combined",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.4,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4103,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4103,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4103,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "7587b8bb8b61c71ec6272b792b4926f17a4069acb527e053422ac0e29e8ba389",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "a98a3dc45b8617e739969d570c375edd9a4ef77de40db4a3eb0117a1708bf50a",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.017175+00:00",
+    "runtime_s": 0.1641525899995031,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_over_age_4101_tau0.0",
+    "scenario": "over_age",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.6,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "normalized_PI",
+      "settings": {
+        "kp": 0.5,
+        "ki_per_s": 0.125,
+        "antiwindup_per_s": 2.0,
+        "diameter_scale_m": 0.0005,
+        "speed_scale_m_s": 0.05,
+        "control_period_s": 0.1
+      },
+      "initial_integral_normalized": 0.0,
+      "error_convention": "(observation-reference)/diameter_scale",
+      "missing_policy": "freeze integral and hold previous limited command",
+      "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "204508dbe90c99b9fbb3df27b4a08993c6a7873fea9927d7714b457373172ab9",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.223640+00:00",
+    "runtime_s": 0.1946691129996907,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_over_age_4101_tau0.2",
+    "scenario": "over_age",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "exploratory_sensing_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.6,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.2,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "6d35a4c6bbacdc32eb180a5e73bbc6476dcc7bff324f722c7bd5f1b1a80ac2bd",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.413723+00:00",
+    "runtime_s": 0.18315993800024444,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_clean_4101_tau0.1",
+    "scenario": "clean",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "prespecified_filter_sensitivity_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.1,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "5ca8f738a04b4084bb3d8f9586cad14e1e2e531607bb8b0a169030c5bd08b561",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.609394+00:00",
+    "runtime_s": 0.16189313799986849,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_clean_4101_tau0.5",
+    "scenario": "clean",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "prespecified_filter_sensitivity_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 0.0,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.5,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "d795b9f0f2907b09b0d649a7d172bbcc31b7a10249a100985b18c4c8c8301f8a",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "669778a721b7bd27092c5dc8c16e3e0920d4e387d2b83685f0859bfbfd98917a",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.776583+00:00",
+    "runtime_s": 0.16056156800004828,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4101_tau0.1",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "prespecified_filter_sensitivity_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.1,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "bfbb8420b73f2b683175961bef8ab126891f54a311b974fd1ce6f79001722af7",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "ae0873bb575840746b405a494632d57cfd6f11be398fcda6b2bbb026f3717080",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:15.939033+00:00",
+    "runtime_s": 0.15635452199967403,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  },
+  {
+    "run_id": "dev04_noise_4101_tau0.5",
+    "scenario": "noise",
+    "simulated": true,
+    "status": "success",
+    "failure_reason": null,
+    "failure_time_s": null,
+    "study_stage": "prespecified_filter_sensitivity_development",
+    "config": {
+      "duration_s": 20.0,
+      "dt_s": 0.02,
+      "control_period_s": 0.1,
+      "reference_m": 0.0005,
+      "initial_state": {
+        "speed_m_s": 0.05,
+        "diameter_m": 0.0005
+      },
+      "plant": {
+        "tau_v_s": 0.25,
+        "tau_d_s": 2.0,
+        "minimum_speed_m_s": 0.025,
+        "maximum_speed_m_s": 0.1,
+        "command_slew_m_s2": 0.05,
+        "actuator_deadband_m_s": 0.0
+      },
+      "sensor": {
+        "sample_period_s": 0.1,
+        "processing_delay_s": 0.2,
+        "stale_after_s": 0.4,
+        "noise_std_m": 1e-05,
+        "bias_m": 0.0,
+        "dropout_probability": 0.0
+      }
+    },
+    "policy": {
+      "type": "PI_with_causal_low_pass",
+      "filter_tau_s": 0.5,
+      "initialization": "first fresh observation; reset on stale",
+      "timestamps": "newest contributing raw acquisition/arrival, unchanged",
+      "held_sample_policy": "update only for a new acquisition",
+      "inner_controller": {
+        "type": "normalized_PI",
+        "settings": {
+          "kp": 0.5,
+          "ki_per_s": 0.125,
+          "antiwindup_per_s": 2.0,
+          "diameter_scale_m": 0.0005,
+          "speed_scale_m_s": 0.05,
+          "control_period_s": 0.1
+        },
+        "initial_integral_normalized": 0.0,
+        "error_convention": "(observation-reference)/diameter_scale",
+        "missing_policy": "freeze integral and hold previous limited command",
+        "recovery_policy": "align integral to previous limited command, skip integration for that tick"
+      }
+    },
+    "seed_streams": {
+      "noise": {
+        "seed": 4101,
+        "spawn_key": [
+          0
+        ]
+      },
+      "dropouts": {
+        "seed": 4101,
+        "spawn_key": [
+          1
+        ]
+      },
+      "flow": {
+        "seed": 4101,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    "trace_sha256": "bfbb8420b73f2b683175961bef8ab126891f54a311b974fd1ce6f79001722af7",
+    "code_sha256": {
+      "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+      "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+      "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+      "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    "run_definition_sha256": "b758087c8e10fb61f6b699c3b48b63db8dba90aa48f03765527fc4650ab1cdb9",
+    "integration_method": "classical RK4, held inputs per base interval",
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0"
+    },
+    "recorded_at_utc": "2026-10-30T03:56:16.101622+00:00",
+    "runtime_s": 0.15679544700014958,
+    "scope": "uncalibrated assumed-model run; no physical validation"
+  }
+]

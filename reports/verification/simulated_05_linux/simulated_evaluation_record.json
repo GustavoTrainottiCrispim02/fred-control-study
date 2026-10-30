@@ -1,0 +1,13 @@
+{
+  "simulated": true,
+  "stage": "frozen independent synthetic evaluation",
+  "frozen_at_utc": "2026-10-30T03:50:40.016120+00:00",
+  "evaluation_freeze_sha256": "b2eb1625f12e4951c32518613b3ec305ae3c70d0805b7fe214660476bda540e0",
+  "primary_runs": 96,
+  "pairs": 48,
+  "extra_numerical_audit_runs": 2,
+  "gains_or_filter_retuned": false,
+  "runtime_s": 28.320464049000293,
+  "numerical_audit_passed": true,
+  "scope": "independent of development seeds; conditional on assumed models, not physical validation"
+}

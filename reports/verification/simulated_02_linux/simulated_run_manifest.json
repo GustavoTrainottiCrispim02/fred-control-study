@@ -1,0 +1,98 @@
+{
+  "run_id": "02_timing",
+  "scenario": "noise_delay_burst_and_hold_verification",
+  "simulated": true,
+  "status": "success",
+  "failure_reason": null,
+  "failure_time_s": null,
+  "study_stage": "verification",
+  "config": {
+    "duration_s": 4.0,
+    "dt_s": 0.02,
+    "control_period_s": 0.1,
+    "reference_m": 0.0005,
+    "initial_state": {
+      "speed_m_s": 0.05,
+      "diameter_m": 0.0005
+    },
+    "plant": {
+      "tau_v_s": 0.25,
+      "tau_d_s": 2.0,
+      "minimum_speed_m_s": 0.025,
+      "maximum_speed_m_s": 0.1,
+      "command_slew_m_s2": 0.05,
+      "actuator_deadband_m_s": 0.0
+    },
+    "sensor": {
+      "sample_period_s": 0.1,
+      "processing_delay_s": 0.2,
+      "stale_after_s": 0.4,
+      "noise_std_m": 5e-06,
+      "bias_m": 0.0,
+      "dropout_probability": 0.0
+    }
+  },
+  "policy": {
+    "type": "hold_on_missing",
+    "initial_speed_m_s": 0.05,
+    "wrapped": {
+      "type": "scheduled_open_loop",
+      "steps_time_s_speed_m_s": [
+        [
+          0.0,
+          0.05
+        ],
+        [
+          0.6,
+          0.065
+        ],
+        [
+          1.4,
+          0.04
+        ],
+        [
+          2.6,
+          0.055
+        ]
+      ]
+    }
+  },
+  "seed_streams": {
+    "noise": {
+      "seed": 20261029,
+      "spawn_key": [
+        0
+      ]
+    },
+    "dropouts": {
+      "seed": 20261029,
+      "spawn_key": [
+        1
+      ]
+    },
+    "flow": {
+      "seed": 20261029,
+      "spawn_key": [
+        2
+      ]
+    }
+  },
+  "trace_sha256": "166a00ab5c9eef3f0ef973ec453426ad16d84d02afda56923ab245783a83e129",
+  "code_sha256": {
+    "plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+    "sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+    "controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+    "simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+  },
+  "run_definition_sha256": "a96da406e6b1a1c96ce3826fd82e4128ed698288787ad834a86134df1fd0599d",
+  "integration_method": "classical RK4, held inputs per base interval",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "recorded_at_utc": "2026-10-30T03:55:45.819755+00:00",
+  "runtime_s": 0.03669550199992955,
+  "scope": "uncalibrated assumed-model run; no physical validation"
+}

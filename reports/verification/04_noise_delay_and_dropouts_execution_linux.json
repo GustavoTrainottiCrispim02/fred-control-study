@@ -1,0 +1,11 @@
+{
+  "notebook": "04_noise_delay_and_dropouts.ipynb",
+  "source_sha256": "e84f242e7e02b38e9d3233ae525fa67c5e5720601cb825f2283ce343728c51cc",
+  "execution_mode": "new process and fresh in-process ipykernel",
+  "standard_zmq_kernel_checked": false,
+  "code_cells_executed": 8,
+  "plot_count": 5,
+  "notebook_runtime_seconds": 7.4151327499994295,
+  "notebook_errors": 0,
+  "scope": "environment/equilibrium/simulator verification or development comparison; no physical validation"
+}

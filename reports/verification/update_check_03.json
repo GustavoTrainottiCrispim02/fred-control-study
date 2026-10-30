@@ -1,0 +1,10 @@
+{
+  "successful_update": true,
+  "notebooks_00_01_02_preserved": true,
+  "environment_and_git_preserved": true,
+  "payload_hashes_match": true,
+  "original_byte_backups": true,
+  "conflict_rejected_without_writes": true,
+  "idempotent": true,
+  "context": "temporary host copies; not user Mac"
+}

@@ -1,0 +1,11 @@
+{
+  "notebook": "03_baseline_feedback_control.ipynb",
+  "source_sha256": "e136d08d15b3b9cf1f8f77cec6cb4ecdef165e8466303de70a52001f08e660e6",
+  "execution_mode": "new process and fresh in-process ipykernel",
+  "standard_zmq_kernel_checked": false,
+  "code_cells_executed": 8,
+  "plot_count": 4,
+  "notebook_runtime_seconds": 19.940307903999383,
+  "notebook_errors": 0,
+  "scope": "environment/equilibrium/simulator verification or development comparison; no physical validation"
+}

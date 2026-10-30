@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "purpose": "Milestone 02 assumed-model verification only; not a frozen controller evaluation",
+  "duration_s": 4.0,
+  "dt_s": 0.02,
+  "control_period_s": 0.1,
+  "sensor": {
+    "sample_period_s": 0.1,
+    "processing_delay_s": 0.2,
+    "stale_after_s": 0.4,
+    "noise_std_m": 0.0,
+    "bias_m": 0.0,
+    "dropout_probability": 0.0
+  },
+  "command_slew_m_s2": 0.05,
+  "illustrative_timing_noise_std_m": 0.000005,
+  "illustrative_invalid_acquisition_interval_s": [1.0, 1.6],
+  "seed": 20261029,
+  "provenance": "Analyst-assumed numerical demonstration values; docs/SIMULATOR_PROTOCOL.md",
+  "notes": [
+    "Read nominal operating point and lag assumptions from nominal.json.",
+    "Every timing value must align exactly with the integration grid except the age threshold.",
+    "Noise is additive in diameter, not pixels; dropout frames carry None and a validity flag.",
+    "No spatial transport delay, hardware model identification, feedback tuning or evaluation is performed."
+  ]
+}

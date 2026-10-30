@@ -1,0 +1,5 @@
+{
+  "access_date": "2026-10-29",
+  "sources": [{"url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.lfilter.html", "read": "Parameters, initial conditions, standard difference equation and transfer-function notes", "supports": "Independent scalar EMA difference-equation reference using existing scipy.signal.lfilter; no new package or physical parameter"}],
+  "project_derivation": "Acquisition-aware recursion, lag/variance derivations and stale/reset policies are specified in docs/SENSING_STRESS_PROTOCOL.md; no camera calibration is inferred."
+}

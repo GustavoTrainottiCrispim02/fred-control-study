@@ -1,0 +1,153 @@
+{
+  "milestone": "01",
+  "base": "original milestone-00 supplied files",
+  "preserves": [
+    ".venv/",
+    ".git/",
+    "notebooks/00_environment_and_scope.ipynb",
+    "local manifests and outputs",
+    "unlisted paths"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "old_sha256": "f5aa451a2b2519efd9aad920202615a532c8a4d17a25d463d6cae2e4d403d91a",
+      "new_sha256": "983bcc90d863f062976bd4bebcdea9a61f3d30b3f0c89f2596e41306ef4b0dfc"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "bbe83b011db85ef484ec7920d4d594705ff4408e54dd6a891e9df89e8e9a2b08",
+      "new_sha256": "b72e66b1d4faceb2954e409d69584acff921523b2d474df89f2256eefd6f7a76"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "old_sha256": "9fbbd4a300322db36ee8a3a896a669ad8a80b2c2523dce52fd1a02dde509e378",
+      "new_sha256": "e87729d4f288ed8307d50577ce4260678751314965b320a6001533681ca7c2f4"
+    },
+    {
+      "path": "DECISIONS.md",
+      "old_sha256": "a8955ecb9c0acf3846e1e08a3caf26211364a84347ec15a76a0f86da3a414080",
+      "new_sha256": "7b24e6ca0a999c0d91b4b8183698f49ee8c0c8b224c3ed0c0259cd576b33902a"
+    },
+    {
+      "path": "RESEARCH_LOG.md",
+      "old_sha256": "d8f073e7d184286c3f302984fe7d19e674df5fe18eab0bf7c6a4b57162c40889",
+      "new_sha256": "178e29961fbf699cc174ba63a7468735cfbfb81ddbc7fb2e5335b4326869ac5a"
+    },
+    {
+      "path": "NEXT_STEPS.md",
+      "old_sha256": "cd17ee45d92c1d53dd45c110a1ba38854c90ea271bc8fcbcd5e503565f3655f6",
+      "new_sha256": "b2bbafab8ff4fc754a3e68cc7eb11b919036e986ad166b3970224bb0fe7bc668"
+    },
+    {
+      "path": "docs/LITERATURE_MAP.md",
+      "old_sha256": "8c21b23a48033d17fbb0bc2a9257c75292c7a9d0fa811dd3eb45c5be277c010c",
+      "new_sha256": "23e646594e9859dd4ff17d9dc18e39e2f9ef5f6cbad1d3563f670d915b543d4c"
+    },
+    {
+      "path": "docs/ASSUMPTION_LEDGER.md",
+      "old_sha256": "cf769aa7fb3ba2539cfcd76728ef48ef6735aad22ef25866147d9bc589611a86",
+      "new_sha256": "74e586d9a6211c8e3897604e70bf2e5e52e5440a0f450f08d867d45056d631b9"
+    },
+    {
+      "path": "docs/NOTEBOOK_ROADMAP.md",
+      "old_sha256": "fad5e93cedcbd31111f50d2c059eff46d2f459e4fbbe57587ede9a00a8ae1c89",
+      "new_sha256": "0f4dee1cd00c457613ce47cf7513840e6ed555fd3342244feaa4194ba3799372"
+    },
+    {
+      "path": "tests/README.md",
+      "old_sha256": "644f2425e64fffd6415b15b7fd3c5d0d26b4f3c375425fa3dba0ca476b848952",
+      "new_sha256": "3ae81d68e89eec8797de1facae2f78af4cc8f2f2e7890990f8d3997fd6319b77"
+    },
+    {
+      "path": "src/fred_control/__init__.py",
+      "old_sha256": "87b0f02b7a9234955de9c44bc73c8a491ed8df397a8e7d91b5b5f670052ef095",
+      "new_sha256": "9192c6f938721b0cfbce62ea6280248b31cb0311e804fdfbbd419d2689c575d0"
+    },
+    {
+      "path": "references/references.bib",
+      "old_sha256": "9e9dd6f40825b763aa5f400a2b5d2dd2655885bd8bcfa50552ec4140f2cab70c",
+      "new_sha256": "6ffd234af73d5b05c93134d362f62b86b4c6ffe578bbee06fa02d569d13a5906"
+    },
+    {
+      "path": "notebooks/01_physics_and_operating_point.ipynb",
+      "old_sha256": null,
+      "new_sha256": "fc697037dbbdc76cb3d7d62df3f0044b69bdcd5770a20b4dc832ab61bf94652c"
+    },
+    {
+      "path": "src/fred_control/plant.py",
+      "old_sha256": null,
+      "new_sha256": "0295f4ad8aa46acb5f5fb1b02ee1b634203cfc7d469bc2fe5c0d6ef8e327d845"
+    },
+    {
+      "path": "configs/nominal.json",
+      "old_sha256": null,
+      "new_sha256": "613f238caa4f5f61cb5bf182db3f309e8c8e49fa8478e5633f9de2e03e4e106f"
+    },
+    {
+      "path": "tests/test_equilibrium_physics.py",
+      "old_sha256": null,
+      "new_sha256": "021fd0588842e3443b285e92424d6fe6e7549fbf705bf6feab606f047d0ac01e"
+    },
+    {
+      "path": "docs/MATHEMATICAL_MODEL.md",
+      "old_sha256": null,
+      "new_sha256": "3e2519f88a733e9a093be0755747b00cfc7c5ecf9d6275b0f67c2382442374e3"
+    },
+    {
+      "path": "docs/ASSUMPTIONS_AND_PARAMETERS.md",
+      "old_sha256": null,
+      "new_sha256": "d99f69854db0383e2e516f16a8db1ee45ee74912e5b5b07ad2b529718e3355ec"
+    },
+    {
+      "path": "docs/FOCUSED_METHODS_REVIEW.md",
+      "old_sha256": null,
+      "new_sha256": "e39280645b065a434cc9a2204e80d6ff97a7b4dfaa8eae8b07992ebeb94ea82a"
+    },
+    {
+      "path": "references/source_access_01.json",
+      "old_sha256": null,
+      "new_sha256": "bf1654ce43555653b21d1e1e30d3039e20f37643c61d4656a9a6122284df8f31"
+    },
+    {
+      "path": "scripts/check_notebooks_inprocess.py",
+      "old_sha256": null,
+      "new_sha256": "c7fbe54354d17e1c1d0b48a1056c1b2a09a3ea1a6955d1d3698bbc65a1bcb54a"
+    },
+    {
+      "path": "MILESTONE_01_README.md",
+      "old_sha256": null,
+      "new_sha256": "675c916279a8c391d964d8ecc1a073885e4cb7589ea5045638a75554863be974"
+    },
+    {
+      "path": "reports/VERIFICATION_01.md",
+      "old_sha256": null,
+      "new_sha256": "20a6273ff73fa18d756e2ca838238b353a08e9b6e8c76a4a2869ade89aed01d8"
+    },
+    {
+      "path": "reports/verification/01_physics_and_operating_point_execution_linux.json",
+      "old_sha256": null,
+      "new_sha256": "9b99e12502f1b5761b85cc53d017ed9d7b8067316fa8af66687193c0a03ca051"
+    },
+    {
+      "path": "reports/verification/01_physics_and_operating_point_figure_1_linux.png",
+      "old_sha256": null,
+      "new_sha256": "1c2d17e2ecea04817b8a45ec0d3c61fb6678d9202a4657d994c0e7036784a8e4"
+    },
+    {
+      "path": "reports/verification/01_physics_and_operating_point_figure_2_linux.png",
+      "old_sha256": null,
+      "new_sha256": "52bcad6893bc84b19d412670e1ed82eb545a00ed5883b00bfe4115ec39f667ba"
+    },
+    {
+      "path": "reports/verification/01_physics_and_operating_point_figure_3_linux.png",
+      "old_sha256": null,
+      "new_sha256": "817402af78494bd82bbf12147063f7245f2efed1a4b7acefe1bbd987f5f6fa4c"
+    },
+    {
+      "path": "reports/verification/01_physics_and_operating_point_inprocess_linux.ipynb",
+      "old_sha256": null,
+      "new_sha256": "0eacd6856232bdbcbe6a027c4fe42f781f509f1f615ce33737fa61e6818110d0"
+    }
+  ]
+}

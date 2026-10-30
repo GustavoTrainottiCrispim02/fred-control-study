@@ -1,0 +1,12 @@
+{
+  "successful_update": true,
+  "preflight_without_writes": true,
+  "notebooks_00_through_05_preserved": true,
+  "environment_and_git_preserved": true,
+  "unlisted_local_files_preserved": true,
+  "payload_hashes_match": true,
+  "original_byte_backups": true,
+  "conflict_rejected_without_writes": true,
+  "idempotent": true,
+  "context": "temporary host copies of supplied milestone05; not user Mac"
+}

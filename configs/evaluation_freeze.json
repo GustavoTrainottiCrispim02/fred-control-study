@@ -1,0 +1,19 @@
+{
+  "protocol_version": 1,
+  "frozen_at_utc": "2026-10-30T03:50:40.016120+00:00",
+  "purpose": "local pre-run scientific snapshot; not external preregistration",
+  "files": {
+    "docs/EXPERIMENT_PROTOCOL.md": "f89f5f8d813a8669789df1be11d85a077e52d434c85791a8211bb74c7d5c1b7a",
+    "configs/evaluation.json": "9ed884ce9d024c1200e4c44d68cdac0396b1fecfadf97eda890455abd9a7099d",
+    "configs/nominal.json": "613f238caa4f5f61cb5bf182db3f309e8c8e49fa8478e5633f9de2e03e4e106f",
+    "configs/baseline_pi.json": "8aa306f9c7415cd7a92e729ed398f14fa346f7357a870671ba928ad17e68fe3a",
+    "configs/development.json": "3e4cdb1fd95ac21458741dd258ff56c5a7b9b164d65149ff0a5bae588faedcc8",
+    "configs/sensing_stress.json": "5ec2a480e061ccc1061b732edadd7790e182b94aaa8a9ea07047de5b430c53aa",
+    "src/fred_control/evaluation.py": "2ebd29436ad52549d1878f9bf664ffe9e967cf1717fc8395fdcd51978c1f50e3",
+    "src/fred_control/plant.py": "bddc71e3aa5b42550700403a6021cb4c41a70d251dcd6f37344bbd9a380f9d3c",
+    "src/fred_control/sensors.py": "1b05142a2b3e3a5947a939a303c1f063b26215e98ed3a38fc3410bf704b0d2ce",
+    "src/fred_control/controllers.py": "2591cc44ea0132d619aa5a0daab6d490ed9ddf63a1a1a49f1c355aa574d0c563",
+    "src/fred_control/simulation.py": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785",
+    "src/fred_control/metrics.py": "b15af4f8e1b9b3124c7c8c0db9f75ecc21c02bff28088662f6fb812cf1d9b7d7"
+  }
+}

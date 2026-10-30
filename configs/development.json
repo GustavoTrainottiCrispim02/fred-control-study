@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "stage": "baseline development only; not frozen robustness evaluation",
+  "duration_s": 20.0,
+  "dt_s": 0.02,
+  "control_period_s": 0.1,
+  "sensor_period_s": 0.1,
+  "processing_delay_s": 0.2,
+  "stale_after_s": 0.4,
+  "noise_ratio_disturbed": 0.002,
+  "tolerance_ratio": 0.02,
+  "movement_weight": 0.02,
+  "kp_grid": [0.5, 1.0, 2.0, 4.0, 8.0],
+  "ki_per_s_grid": [0.125, 0.25, 0.5, 1.0, 2.0],
+  "antiwindup_per_s": 2.0,
+  "design_scales": {"diameter_m": 0.0005, "speed_m_s": 0.05},
+  "scenarios": [
+    {"name": "nominal", "seed": 3101, "flow_segments": [], "noisy": false},
+    {"name": "flow_pulse", "seed": 3102, "flow_segments": [[4.0, 12.0, 1.15]], "noisy": true},
+    {"name": "flow_reversal", "seed": 3103, "flow_segments": [[4.0, 10.0, 1.10], [10.0, 16.0, 0.90]], "noisy": true}
+  ],
+  "diagnostics": {
+    "infeasible_flow_segments": [[4.0, 12.0, 3.0]],
+    "dropout_acquisition_interval_s": [7.0, 8.5]
+  },
+  "provenance": "Analyst-assumed values and bounded design choices declared in docs/BASELINE_PI_PROTOCOL.md before search."
+}

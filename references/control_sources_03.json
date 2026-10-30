@@ -1,0 +1,8 @@
+{
+  "access_date": "2026-10-29",
+  "sources": [
+    {"url": "https://python-control.readthedocs.io/en/latest/examples/cruise.html", "authors": "Richard M. Murray and Karl J. Astrom", "read": "PI and anti-windup sections, including integral tracking-discrepancy code", "supports": "General anti-windup context only; no vehicle gains/results imported; library not installed"},
+    {"url": "https://www.cds.caltech.edu/~murray/FBS/Chapter_10_-_PID_Control.html", "read": "Indexed chapter summary only; direct fetch failed", "supports": "General integral-windup/implementation context; full textbook chapter not reviewed"}
+  ],
+  "implementation": "Project-specific normalized recurrence, previous-command timing and stale/recovery rules are specified in docs/BASELINE_PI_PROTOCOL.md."
+}

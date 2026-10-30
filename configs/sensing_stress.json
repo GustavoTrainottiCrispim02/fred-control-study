@@ -1,0 +1,25 @@
+{
+  "stage": "exploratory sensing development; no independent evaluation",
+  "duration_s": 20.0,
+  "dt_s": 0.02,
+  "control_period_s": 0.1,
+  "sensor_period_s": 0.1,
+  "stale_after_s": 0.4,
+  "filter_tau_s": 0.2,
+  "sensitivity_tau_s": [0.0, 0.1, 0.2, 0.5],
+  "tolerance_ratio": 0.02,
+  "flow_pulse": [4.0, 12.0, 1.15],
+  "scenarios": [
+    {"name": "clean", "noise_ratio": 0.0, "delay_s": 0.2, "seeds": [4101]},
+    {"name": "noise", "noise_ratio": 0.02, "delay_s": 0.2, "seeds": [4101, 4102, 4103]},
+    {"name": "delay", "noise_ratio": 0.0, "delay_s": 0.4, "seeds": [4101]},
+    {"name": "isolated_loss", "noise_ratio": 0.0, "delay_s": 0.2, "seeds": [4101], "isolated_losses_s": [6.0, 10.0, 14.0]},
+    {"name": "burst_loss", "noise_ratio": 0.0, "delay_s": 0.2, "seeds": [4101], "burst_s": [7.0, 8.5]},
+    {"name": "combined", "noise_ratio": 0.02, "delay_s": 0.4, "seeds": [4101, 4102, 4103], "burst_s": [7.0, 8.5]},
+    {"name": "over_age", "noise_ratio": 0.0, "delay_s": 0.6, "seeds": [4101]}
+  ],
+  "primary_runs": 22,
+  "extra_sensitivity_runs": 4,
+  "baseline_settings": "configs/baseline_pi.json",
+  "provenance": "Analyst assumptions and prespecified development choices in docs/SENSING_STRESS_PROTOCOL.md; filter constant is not optimized after observing results."
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "Illustrative analyst assumptions for notebook 01; not calibrated to FrED",
+  "operating_point": {
+    "diameter_m": 0.0005,
+    "pulling_speed_m_s": 0.05
+  },
+  "candidate_dynamics": {
+    "tau_v_s": 0.25,
+    "tau_d_s": 2.0
+  },
+  "provisional_speed_bounds": {
+    "minimum_m_s": 0.025,
+    "maximum_m_s": 0.1
+  },
+  "provenance": "docs/ASSUMPTIONS_AND_PARAMETERS.md",
+  "notes": [
+    "Flow is derived from the chosen diameter and speed, not independently measured.",
+    "Time constants support algebraic derivation only; transient integration starts in milestone 02.",
+    "Bounds demonstrate equilibrium feasibility in the assumed model, not safe hardware limits."
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "milestone": "03",
+  "base": "supplied milestone-02 files",
+  "preserves": [
+    ".venv/",
+    ".git/",
+    "notebooks/00_environment_and_scope.ipynb",
+    "notebooks/01_physics_and_operating_point.ipynb",
+    "notebooks/02_simulator_and_verification.ipynb",
+    "local outputs/manifests",
+    "unlisted files"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "old_sha256": "aa9b1dccf83cb4c22c6e7c2499099e505dbacf11ca1aac66716fc811b72e48b3",
+      "new_sha256": "ab35d4fdfb987e56e6f20372addc83f2167df5e290ded6ee1fb20106da7c0957"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "old_sha256": "b8f934245aca58629b61fd15ed780a6eaa93c669d23ea35ae1664610e2108f4c",
+      "new_sha256": "d505cb75c6760d58fef79c8f4110f0643050a01f79fc98dada5443baf64ea35b"
+    },
+    {
+      "path": "NEXT_STEPS.md",
+      "old_sha256": "4ef686fbbc3e86a54d8c43e2d6424fbe77f905afdb80109526ea58a4b0111e71",
+      "new_sha256": "cc8d1c4501c08d9d5a560e7d5838987fae7aba03c3cec55dc63f6047083a9f4d"
+    },
+    {
+      "path": "DECISIONS.md",
+      "old_sha256": "861a98c6a5c2e2c39694209c228f78c8bfb3de83fd338d8c387bf5fea24dcf26",
+      "new_sha256": "6d3b0a32e2cda724cfe4c98d3404a57c97e937e9046e0eaf9104fce6e8ea18c4"
+    },
+    {
+      "path": "RESEARCH_LOG.md",
+      "old_sha256": "e6d552a653be2e0c7cb29231e914145996944c7d3a0f8ddde84aea1b711e18cc",
+      "new_sha256": "1fde724c6af988e4d9760c802da702523f9d36fdf3850bb4583b076d70f2c1a9"
+    },
+    {
+      "path": "src/fred_control/controllers.py",
+      "old_sha256": "d1782cc6a4a3cd534b2418aff5d06263acbed74a55a1557b222e512272b0657c",
+      "new_sha256": "01d78b4c00c11d1ec5a21917936a412afb822894e74a03b7ee73570a3fe0ae61"
+    },
+    {
+      "path": "src/fred_control/simulation.py",
+      "old_sha256": "de738b7edf4a598fca643f5d0bee4e649578ee149ae317c70547bcf3cccfbc3e",
+      "new_sha256": "7518271406bf316f5bc50c00a04060f4ff5424e690da8efe97ccec8afb814785"
+    },
+    {
+      "path": "scripts/check_notebooks_inprocess.py",
+      "old_sha256": "19e48fc7ea547bab511f24245bb607d13072679e467573674bdc50364ed04bb0",
+      "new_sha256": "569af8bb0fd39a96d1d97364814911e99af607aa875e32cc1f8117b3d82ac466"
+    },
+    {
+      "path": "docs/ASSUMPTIONS_AND_PARAMETERS.md",
+      "old_sha256": "4adc8ed58cad87a0c30d03b144862712e91f26e1d71048f4362b7c52096dd847",
+      "new_sha256": "422690dce94f9079414bc22b7da0da8bc15b898dfe10e33697894d850d7e052a"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "old_sha256": "6e2c6a4a91d494f5851cbc82c6c63d0f553ce6869cd430fbb6eb7dcaba70fd59",
+      "new_sha256": "baa5840bfc143ad1b3457158bdc96b7bcf0679d2c46f41410aae2ccabbf8a33e"
+    },
+    {
+      "path": "docs/SIMULATOR_PROTOCOL.md",
+      "old_sha256": "9f18623b728b45334ae016c8a7fba660646d3a2c0d7e4c44e64ba0467f172017",
+      "new_sha256": "f9b172b415b4b2eea50ba3b4ba1ca46781800a60ae8f479f94b9b6b14942e95d"
+    },
+    {
+      "path": "docs/NOTEBOOK_ROADMAP.md",
+      "old_sha256": "ced4b20310575ea369e4e145f9998bf4da8c5b6489855356c8f7201b63900b39",
+      "new_sha256": "5a8518def43b7eaf14f6d7b893fc77a5bd02fcb273691e8ae6bd2d5a817f439d"
+    },
+    {
+      "path": "tests/README.md",
+      "old_sha256": "ea903842ee2b4e8f747e6172c721590e9a6704ed3f717b2cbfb85848a74a177e",
+      "new_sha256": "26b80d1b06c0eeee95db93fecf843fcebab9e5d2d188fe2a44848363b811abfe"
+    },
+    {
+      "path": "MILESTONE_03_README.md",
+      "old_sha256": null,
+      "new_sha256": "7bccaa422b2ff8db4bb1d4aa13217736e4a68f2f338767f9b05bbbd9b4b6cb4a"
+    },
+    {
+      "path": "docs/BASELINE_PI_PROTOCOL.md",
+      "old_sha256": null,
+      "new_sha256": "6ceef0a1aec310441b59d4e8caa711a098ed99cdab49989693362f4efbcf0d66"
+    },
+    {
+      "path": "configs/development.json",
+      "old_sha256": null,
+      "new_sha256": "3e4cdb1fd95ac21458741dd258ff56c5a7b9b164d65149ff0a5bae588faedcc8"
+    },
+    {
+      "path": "configs/baseline_pi.json",
+      "old_sha256": null,
+      "new_sha256": "8aa306f9c7415cd7a92e729ed398f14fa346f7357a870671ba928ad17e68fe3a"
+    },
+    {
+      "path": "src/fred_control/metrics.py",
+      "old_sha256": null,
+      "new_sha256": "b15af4f8e1b9b3124c7c8c0db9f75ecc21c02bff28088662f6fb812cf1d9b7d7"
+    },
+    {
+      "path": "src/fred_control/experiments.py",
+      "old_sha256": null,
+      "new_sha256": "b04f0cec36f1e3afb76ad9ec6108178730299c4d7be0a32a8a900cf04bc1c074"
+    },
+    {
+      "path": "tests/test_pi_and_metrics.py",
+      "old_sha256": null,
+      "new_sha256": "c3c7bfffe7715c2325eb2ae227796407a9f1a3a8ddf47cd243dc16b7a0af9d12"
+    },
+    {
+      "path": "notebooks/03_baseline_feedback_control.ipynb",
+      "old_sha256": null,
+      "new_sha256": "e136d08d15b3b9cf1f8f77cec6cb4ecdef165e8466303de70a52001f08e660e6"
+    },
+    {
+      "path": "references/control_sources_03.json",
+      "old_sha256": null,
+      "new_sha256": "c82e307eb4bae49b7e431ec8def77524cd4f3652ef687ffcac7c276f08104cac"
+    },
+    {
+      "path": "reports/VERIFICATION_03.md",
+      "old_sha256": null,
+      "new_sha256": "658a8fc48b86a1945b5b7db6b566e05d861ed172849b29acee9a0ebcd2a787c1"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_execution_linux.json",
+      "old_sha256": null,
+      "new_sha256": "158e1e71f56116624337af01ed2a374b45d7b5e36fd83b5ee3de17470623c901"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_figure_1_linux.png",
+      "old_sha256": null,
+      "new_sha256": "4b56f6bfd47cc9ae47473c5e078af8185532d3b151a2f4ae9264ee76d9580787"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_figure_2_linux.png",
+      "old_sha256": null,
+      "new_sha256": "82912c5190ead7f015c10f5ac07ffdada6a862163c7c272973486b691baccde9"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_figure_3_linux.png",
+      "old_sha256": null,
+      "new_sha256": "01c5855a2985c4182c24d2a7418ae1b689172328b68ceb066f909bd5ee7f2f82"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_figure_4_linux.png",
+      "old_sha256": null,
+      "new_sha256": "929624c1f7573c828eccceda6ce7518ff494823d110e31d0926d5acff2368cd8"
+    },
+    {
+      "path": "reports/verification/03_baseline_feedback_control_inprocess_linux.ipynb",
+      "old_sha256": null,
+      "new_sha256": "6012b61a976ec3b5adcbc4935da4514159f58c3c5646cff814b2d1497eb78940"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_baseline_comparison.csv",
+      "old_sha256": null,
+      "new_sha256": "551a37ed79ff0072e5137647ff2a919185cff20b36849ceb78aca0182dfa74d9"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_dropout_recovery/simulated_controller_log.csv",
+      "old_sha256": null,
+      "new_sha256": "5993685e5eb50025229ad6d25bfe21ab0751a48b9ee7cd3babc5643c5c63e715"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_dropout_recovery/simulated_exogenous_trace.npz",
+      "old_sha256": null,
+      "new_sha256": "420b60db64bea567fe1669af69771dc74934a243d1916ad68c2d84dc03d8ca81"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_dropout_recovery/simulated_measurement_log.csv",
+      "old_sha256": null,
+      "new_sha256": "8727fb5575cb2aef837bc040418d6ca2a553099a72600c697f38daecfa4bdbd0"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_dropout_recovery/simulated_run_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "5412ddbb0d1fbb0cb864d1863801caf3837f18a76eb8279eeea409e2203ad3b8"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_dropout_recovery/simulated_state_log.csv",
+      "old_sha256": null,
+      "new_sha256": "5c74f7687e556117cde39ca19ed889c8538ec9a8e5d45a17e1ad710f20fdb1e5"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_infeasible_flow/simulated_controller_log.csv",
+      "old_sha256": null,
+      "new_sha256": "842d62d5500deaca30bf844e36e34fa5adb7c511fac104a3863aab3b7773f763"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_infeasible_flow/simulated_exogenous_trace.npz",
+      "old_sha256": null,
+      "new_sha256": "2cac63c0ff1aa16693565e05f8f24d1932ceebcc2f59887ab1ea495e1761a8e8"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_infeasible_flow/simulated_measurement_log.csv",
+      "old_sha256": null,
+      "new_sha256": "886b3c665386ffe90f0b0dd896e5918b2c3f6d51ce89b1e5f096e13235c33651"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_infeasible_flow/simulated_run_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "4b5bb9d075cbc05b3dfea116909e8cd57a9966f22003d5050e83997015f51f90"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_diagnostic_infeasible_flow/simulated_state_log.csv",
+      "old_sha256": null,
+      "new_sha256": "6e711755599f1e5d649ab27ca8d11ada4e66999aa685f08223a77fcf1fec4d62"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_PI/simulated_controller_log.csv",
+      "old_sha256": null,
+      "new_sha256": "5beb9b143f70c92ea9ce9a115a1aa5aee68099aac0ede610134dbbdc0e0d0668"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_PI/simulated_exogenous_trace.npz",
+      "old_sha256": null,
+      "new_sha256": "7e126dbba91f3a14dcf14bdd39fd3f108cf6d87bc8af5f42c941dc560da5b18c"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_PI/simulated_measurement_log.csv",
+      "old_sha256": null,
+      "new_sha256": "7ed7f8996d7594384df1f7c1584481304bf5a468b3a1b90efa27e749145fd257"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_PI/simulated_run_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "8aca6c519f319938d36ac19ce72e8ce157d531b52edded55b4801bc48e2d2a5b"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_PI/simulated_state_log.csv",
+      "old_sha256": null,
+      "new_sha256": "5bcf06469221cea81c2053a5712c7453f5a56640f5980ffd319ec1ea0021d654"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_constant_command/simulated_controller_log.csv",
+      "old_sha256": null,
+      "new_sha256": "92a2c4443929caca98c45ca3899303189b2588c7a4ee3efa1cb6945861ad5cce"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_constant_command/simulated_exogenous_trace.npz",
+      "old_sha256": null,
+      "new_sha256": "7e126dbba91f3a14dcf14bdd39fd3f108cf6d87bc8af5f42c941dc560da5b18c"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_constant_command/simulated_measurement_log.csv",
+      "old_sha256": null,
+      "new_sha256": "4ccf28ed185476043cc6c4f74073857a9fc958a2a28cdbebdda689788212dc2c"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_constant_command/simulated_run_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "c908e95a96a4d75f8f418b423128cb12723d714a929132800118e52f8c082da5"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_flow_pulse_constant_command/simulated_state_log.csv",
+      "old_sha256": null,
+      "new_sha256": "6fab890abbf5c832d0ebbd6f308672e615898592cc7c16ab4f95214a0e9a8b27"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_paired_rmse_differences.csv",
+      "old_sha256": null,
+      "new_sha256": "6c977e5a151c9392b5bd7dd30ac70eaeb79a86d19f7bb2e4732ae6b670cd8992"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_selection.json",
+      "old_sha256": null,
+      "new_sha256": "64a57de651e319811114045a4ec4b02b8321e2201766a9bec3d7165d3d31ed9d"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_tuning_ranking.csv",
+      "old_sha256": null,
+      "new_sha256": "27f3f5ebd16b0633352cfab82be0feeb76dcef65be05d2cba4bc7ba8c688626f"
+    },
+    {
+      "path": "reports/verification/simulated_03_linux/simulated_tuning_runs.csv",
+      "old_sha256": null,
+      "new_sha256": "6052e901cfff47d4d2694369ad8bf3fbe8983abf4e44c3f523b9f26df8abe567"
+    }
+  ]
+}

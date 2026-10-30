@@ -1,0 +1,14 @@
+{
+  "status": "Selected within the predeclared notebook-03 development grid; not validated or globally optimal",
+  "kp": 0.5,
+  "ki_per_s": 0.125,
+  "antiwindup_per_s": 2.0,
+  "diameter_scale_m": 0.0005,
+  "speed_scale_m_s": 0.05,
+  "control_period_s": 0.1,
+  "winner_on_grid_edge": true,
+  "error_convention": "(available measured diameter - reference) / diameter_scale",
+  "selection_protocol": "docs/BASELINE_PI_PROTOCOL.md",
+  "development_inputs": "configs/development.json",
+  "limitations": "Conservative boundary winner under a movement-penalized objective; stronger tested gains tracked better with more activity. No evaluation or hardware tuning."
+}

@@ -1,0 +1,184 @@
+{
+  "milestone": "02",
+  "base": "supplied milestone-01 files",
+  "preserves": [
+    ".venv/",
+    ".git/",
+    "notebooks/00_environment_and_scope.ipynb",
+    "notebooks/01_physics_and_operating_point.ipynb",
+    "local outputs/manifests",
+    "unlisted files"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "old_sha256": "b72e66b1d4faceb2954e409d69584acff921523b2d474df89f2256eefd6f7a76",
+      "new_sha256": "aa9b1dccf83cb4c22c6e7c2499099e505dbacf11ca1aac66716fc811b72e48b3"
+    },
+    {
+      "path": "PROJECT_CONTEXT.md",
+      "old_sha256": "e87729d4f288ed8307d50577ce4260678751314965b320a6001533681ca7c2f4",
+      "new_sha256": "b8f934245aca58629b61fd15ed780a6eaa93c669d23ea35ae1664610e2108f4c"
+    },
+    {
+      "path": "NEXT_STEPS.md",
+      "old_sha256": "b2bbafab8ff4fc754a3e68cc7eb11b919036e986ad166b3970224bb0fe7bc668",
+      "new_sha256": "4ef686fbbc3e86a54d8c43e2d6424fbe77f905afdb80109526ea58a4b0111e71"
+    },
+    {
+      "path": "DECISIONS.md",
+      "old_sha256": "7b24e6ca0a999c0d91b4b8183698f49ee8c0c8b224c3ed0c0259cd576b33902a",
+      "new_sha256": "861a98c6a5c2e2c39694209c228f78c8bfb3de83fd338d8c387bf5fea24dcf26"
+    },
+    {
+      "path": "RESEARCH_LOG.md",
+      "old_sha256": "178e29961fbf699cc174ba63a7468735cfbfb81ddbc7fb2e5335b4326869ac5a",
+      "new_sha256": "e6d552a653be2e0c7cb29231e914145996944c7d3a0f8ddde84aea1b711e18cc"
+    },
+    {
+      "path": "src/fred_control/__init__.py",
+      "old_sha256": "9192c6f938721b0cfbce62ea6280248b31cb0311e804fdfbbd419d2689c575d0",
+      "new_sha256": "6378603c3cc0f2df3bd732c9539b160c8abc739ca7555fec17f8c24810fac134"
+    },
+    {
+      "path": "src/fred_control/plant.py",
+      "old_sha256": "0295f4ad8aa46acb5f5fb1b02ee1b634203cfc7d469bc2fe5c0d6ef8e327d845",
+      "new_sha256": "3db266fc32c95696128b326d0bf58ac59fe2107f29f4c453a6873dfb9bc0605d"
+    },
+    {
+      "path": "scripts/check_notebooks_inprocess.py",
+      "old_sha256": "c7fbe54354d17e1c1d0b48a1056c1b2a09a3ea1a6955d1d3698bbc65a1bcb54a",
+      "new_sha256": "19e48fc7ea547bab511f24245bb607d13072679e467573674bdc50364ed04bb0"
+    },
+    {
+      "path": "docs/MATHEMATICAL_MODEL.md",
+      "old_sha256": "3e2519f88a733e9a093be0755747b00cfc7c5ecf9d6275b0f67c2382442374e3",
+      "new_sha256": "48728299c8a32e21eecf3c5628ab1ee33093f1c5fdca5855986a55368b881509"
+    },
+    {
+      "path": "docs/ASSUMPTIONS_AND_PARAMETERS.md",
+      "old_sha256": "d99f69854db0383e2e516f16a8db1ee45ee74912e5b5b07ad2b529718e3355ec",
+      "new_sha256": "4adc8ed58cad87a0c30d03b144862712e91f26e1d71048f4362b7c52096dd847"
+    },
+    {
+      "path": "docs/NOTEBOOK_ROADMAP.md",
+      "old_sha256": "0f4dee1cd00c457613ce47cf7513840e6ed555fd3342244feaa4194ba3799372",
+      "new_sha256": "ced4b20310575ea369e4e145f9998bf4da8c5b6489855356c8f7201b63900b39"
+    },
+    {
+      "path": "tests/README.md",
+      "old_sha256": "3ae81d68e89eec8797de1facae2f78af4cc8f2f2e7890990f8d3997fd6319b77",
+      "new_sha256": "ea903842ee2b4e8f747e6172c721590e9a6704ed3f717b2cbfb85848a74a177e"
+    },
+    {
+      "path": "MILESTONE_02_README.md",
+      "old_sha256": null,
+      "new_sha256": "45dcf5ca20ea9691126e320402f9a07f31675f77518ee13b4833d631db027024"
+    },
+    {
+      "path": "configs/verification.json",
+      "old_sha256": null,
+      "new_sha256": "74f85366e576db737ccdda8063244ba2cc015d503e51b166e4c94c975389f090"
+    },
+    {
+      "path": "src/fred_control/sensors.py",
+      "old_sha256": null,
+      "new_sha256": "32708abeaec8db2ce61726227e572e6f61c82a4467ec166e7bcaa0427d5d5b40"
+    },
+    {
+      "path": "src/fred_control/controllers.py",
+      "old_sha256": null,
+      "new_sha256": "d1782cc6a4a3cd534b2418aff5d06263acbed74a55a1557b222e512272b0657c"
+    },
+    {
+      "path": "src/fred_control/simulation.py",
+      "old_sha256": null,
+      "new_sha256": "de738b7edf4a598fca643f5d0bee4e649578ee149ae317c70547bcf3cccfbc3e"
+    },
+    {
+      "path": "tests/test_simulator.py",
+      "old_sha256": null,
+      "new_sha256": "cc5637d52f10b402769b0b21fd99da9ca5a0d501f91fd1ff077a4170da0ceadd"
+    },
+    {
+      "path": "notebooks/02_simulator_and_verification.ipynb",
+      "old_sha256": null,
+      "new_sha256": "f064b485ec85998541ed87ca5efb0b0fa042c3721902cf5be94e270f3e8091e7"
+    },
+    {
+      "path": "docs/SIMULATOR_PROTOCOL.md",
+      "old_sha256": null,
+      "new_sha256": "9f18623b728b45334ae016c8a7fba660646d3a2c0d7e4c44e64ba0467f172017"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "old_sha256": null,
+      "new_sha256": "6e2c6a4a91d494f5851cbc82c6c63d0f553ce6869cd430fbb6eb7dcaba70fd59"
+    },
+    {
+      "path": "reports/VERIFICATION_02.md",
+      "old_sha256": null,
+      "new_sha256": "fd32f6dfa01954dc1517eb86c96a3e0170de8ee8f19ae3511811b9b8b6ba4654"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_execution_linux.json",
+      "old_sha256": null,
+      "new_sha256": "23226b971566b479c87f8c6a5a64b8144531314c7e06944c8a55e08337d0c919"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_figure_1_linux.png",
+      "old_sha256": null,
+      "new_sha256": "fa03111efbc3710136f504f4988465e1214b0803479fdef4ae804f8bea3cf2da"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_figure_2_linux.png",
+      "old_sha256": null,
+      "new_sha256": "981a19d7f8a539dc3f33e2bed40aa931c9becacf55ea9fc882105e103a3e163f"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_figure_3_linux.png",
+      "old_sha256": null,
+      "new_sha256": "aabcc45562bcfb2dedc11c14f921fbff662c3c0acf0c9c32504cb2ce1ff65fdb"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_figure_4_linux.png",
+      "old_sha256": null,
+      "new_sha256": "a2dce4853c6b96e17d01f528160cc5731c5d538fb30862df22661b004afc009c"
+    },
+    {
+      "path": "reports/verification/02_simulator_and_verification_inprocess_linux.ipynb",
+      "old_sha256": null,
+      "new_sha256": "7243526a9fa72f061fcbda5914028551f1bb0e7d511c2b5384f654c8bbfc2ea6"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_convergence_check.csv",
+      "old_sha256": null,
+      "new_sha256": "8bcf8e61dd8a82562a0ab35a005214bd1fd8203e9f272dd17d06f199f93e2198"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_exogenous_trace.npz",
+      "old_sha256": null,
+      "new_sha256": "8c9a8d0e4ee51a02c7975f5df9897782ea1870a7fbff39ebb5221772c2d84d21"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_expected_failure_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "2ca404a9fec95780189c83883d8983ac70ea118521addcf689588923ecf60e7c"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_measurement_log.csv",
+      "old_sha256": null,
+      "new_sha256": "fc92e2490d2daaaa973fc58673d4439b0eead4cd88203c3cf49aed1e00bcbd2c"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_run_manifest.json",
+      "old_sha256": null,
+      "new_sha256": "91b262693f9dfbe0937ca4b21a27c83c1cbe3f885c1b69f2fa044d7e8576886d"
+    },
+    {
+      "path": "reports/verification/simulated_02_linux/simulated_state_log.csv",
+      "old_sha256": null,
+      "new_sha256": "fcf208d354619c98a41b088fd9969dd1bc3911fe06c5112af124e87d20e7306e"
+    }
+  ]
+}

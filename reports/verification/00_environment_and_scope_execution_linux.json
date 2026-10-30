@@ -1,0 +1,11 @@
+{
+  "notebook": "00_environment_and_scope.ipynb",
+  "source_sha256": "ceeb98a49e5e0a7a76f84b6cc52b1fd24961b61482c3f47f584e9105518b4d4a",
+  "execution_mode": "new process and fresh in-process ipykernel",
+  "standard_zmq_kernel_checked": false,
+  "code_cells_executed": 6,
+  "plot_count": 1,
+  "notebook_runtime_seconds": 1.9176945930003058,
+  "notebook_errors": 0,
+  "scope": "environment/equilibrium/simulator verification or development comparison; no physical validation"
+}

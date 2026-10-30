@@ -1,0 +1,9 @@
+{
+  "execution_mode": "fresh in-process IPython kernel in a new Python process",
+  "standard_zmq_kernel_checked": false,
+  "code_cells_executed": 6,
+  "plot_count": 1,
+  "notebook_runtime_seconds": 1.8400854209999125,
+  "notebook_errors": 0,
+  "purpose": "environment only; no fiber-control experiments"
+}

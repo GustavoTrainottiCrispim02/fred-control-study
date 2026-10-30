@@ -1,0 +1,9 @@
+{
+  "successful_update": true,
+  "protected_notebook_environment_git_preserved": true,
+  "all_payload_hashes_match": true,
+  "backup_bytes_match_original": true,
+  "conflict_rejected_without_writes": true,
+  "idempotent_reapplication": true,
+  "test_environment": "temporary copies on assistant Linux host; not user Mac"
+}

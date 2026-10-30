@@ -1,0 +1,12 @@
+{
+  "protocol_version": 1,
+  "frozen_at_utc": "2026-10-30T04:13:53.684634+00:00",
+  "files": {
+    "configs/virtual_sensor.json": "683196e0f11195a346d24f2473fbc5958ee1fe8ffebfb99d48e881179f66b47f",
+    "docs/VIRTUAL_SENSOR_PROTOCOL.md": "44967877337afa486c347e9c143d6ed88af65401b04a24f35ac1669cdcb58b5c",
+    "src/fred_control/virtual_sensor.py": "cc0d5b710da105de7708314636cb64eb97b244119d3a667fac33435eee6a1f10",
+    "src/fred_control/virtual_experiments.py": "f61cfa7004012e0836e482d734c6bd552c8e6b63c76465cee9e0e59306cddef3",
+    "configs/evaluation_freeze.json": "b2eb1625f12e4951c32518613b3ec305ae3c70d0805b7fe214660476bda540e0"
+  },
+  "scope": "optional 06 fixed design; original 05 remains unchanged"
+}

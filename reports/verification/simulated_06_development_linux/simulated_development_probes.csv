@@ -1,0 +1,3 @@
+scenario,seed,probe_complete,failed_runs,constraint_violation_count,expected_estimation_ticks,common_usable_ticks,common_coverage_fraction,raw_fresh_fraction,hold_estimation_rmse_m,hold_prediction_only_ticks,hold_prediction_only_rmse_m,model_estimation_rmse_m,model_prediction_only_ticks,model_prediction_only_rmse_m,estimation_rmse_difference_m
+development_nominal,6101,True,0,0,100,100,1.0,1.0,5.395536969898728e-06,0,,3.814183455790522e-06,0,,-1.5813535141082063e-06
+development_nominal,6102,True,0,0,100,100,1.0,1.0,5.579998104611205e-06,0,,3.7561591330160373e-06,0,,-1.823838971595168e-06

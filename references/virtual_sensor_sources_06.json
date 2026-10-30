@@ -1,0 +1,21 @@
+{
+  "accessed_date": "2026-10-30",
+  "sources": [
+    {
+      "url": "https://jckantor.github.io/cbe30338-2021/04.02-State-Estimation.html",
+      "author": "J. C. Kantor",
+      "reading_depth": "Read sections 4.2.3–4.2.7.2 on model prediction, mismatch and measurement correction in the author-maintained thermal-system teaching notebook.",
+      "supports": "General predict/correct observer context only. No plant constants, gains, code or validation imported; our nonlinear delayed replay and cap are explicitly stated design choices."
+    },
+    {
+      "url": "https://cli.github.com/manual/gh_repo_create",
+      "reading_depth": "Official manual: source, private, remote and push options.",
+      "supports": "Mac publishing instructions; no host remote creation claimed."
+    },
+    {
+      "url": "https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github",
+      "reading_depth": "Official initialization, review/commit, CLI and empty-remote import guidance.",
+      "supports": "Preserve local history and import an existing local project into GitHub."
+    }
+  ]
+}

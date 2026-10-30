@@ -1,0 +1,98 @@
+{
+  "review_date": "2026-10-29",
+  "sources": [
+    {
+      "source_id": "Z24",
+      "access_date_local": "2026-10-29",
+      "landing_page": "https://hdl.handle.net/1721.1/157159",
+      "pdf_content_url": "https://dspace.mit.edu/server/api/core/bitstreams/917b6a24-7a9d-4ee1-8f70-8d43c083a73b/content",
+      "size_bytes": 36965303,
+      "md5_matching_mit_listing": "c8d9a05ce7bf7dba0bc950bec0ee5194",
+      "sha256": "d2e05058bce8366c8608a690e70a628f227b970e78a7817c0dc81c30b2df43e4",
+      "reviewed_pdf_page_ranges_1_indexed": [
+        [
+          37,
+          40
+        ],
+        [
+          45,
+          53
+        ]
+      ],
+      "reading_depth": "selected full-text sections; not whole thesis",
+      "device_version": "educational build described in thesis; not verified current hardware",
+      "code_commit_inspected": null
+    },
+    {
+      "source_id": "F25",
+      "access_date_local": "2026-10-29",
+      "landing_page": "https://hdl.handle.net/1721.1/163452",
+      "pdf_content_url": "https://dspace.mit.edu/server/api/core/bitstreams/eb61a0a2-71dd-4238-a6cb-b0b5780ad6db/content",
+      "size_bytes": 61544340,
+      "md5_matching_mit_listing": "9b92b20e3aea4e2206fc0d26ce763b1c",
+      "sha256": "e9e5b3aa54fb9bb43597a68c03b38aee9aa8620f8cb04e6fd8c9503c1564387b",
+      "reviewed_pdf_page_ranges_1_indexed": [
+        [
+          25,
+          29
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          39,
+          43
+        ]
+      ],
+      "reading_depth": "selected full-text sections; not whole thesis",
+      "device_version": "educational build described in thesis; not verified current hardware",
+      "code_commit_inspected": null
+    },
+    {
+      "source_id": "R24",
+      "access_date_local": "2026-10-29",
+      "landing_page": "https://hdl.handle.net/1721.1/157212",
+      "pdf_content_url": "https://dspace.mit.edu/server/api/core/bitstreams/b40599b6-0b60-4b7e-a9d3-cd36a2ad89ec/content",
+      "size_bytes": 30678910,
+      "md5_matching_mit_listing": "296e691cf4ca1f8b630f037f16040f81",
+      "sha256": "f8ad54057152f2afb59791bb831ef180057ee197edb3fcfcffa578404418d44d",
+      "reviewed_pdf_page_ranges_1_indexed": [
+        [
+          55,
+          64
+        ]
+      ],
+      "reading_depth": "selected full-text sections; not whole thesis",
+      "device_version": "educational build described in thesis; not verified current hardware",
+      "code_commit_inspected": null
+    },
+    {
+      "source_id": "S24",
+      "access_date_local": "2026-10-29",
+      "landing_page": "https://hdl.handle.net/1721.1/155900",
+      "pdf_content_url": "https://dspace.mit.edu/server/api/core/bitstreams/4b10f23e-0977-4e28-884d-76646acf9da5/content",
+      "size_bytes": 9890348,
+      "md5_matching_mit_listing": "c63da36852e41839ed7b5007efc03a19",
+      "sha256": "d186caf35e98badc646d5266a53e30395dcc286d577e1c37837ff2a67ce1763c",
+      "reviewed_pdf_page_ranges_1_indexed": [
+        [
+          63,
+          71
+        ],
+        [
+          80,
+          81
+        ]
+      ],
+      "reading_depth": "selected full-text sections; not whole thesis",
+      "device_version": "PLC research variant (S24)",
+      "code_commit_inspected": null
+    }
+  ],
+  "not_reviewed_full_text": [
+    "Ponce et al. 2025 full methods",
+    "2026 education preprint full methods",
+    "public device-code revision"
+  ]
+}

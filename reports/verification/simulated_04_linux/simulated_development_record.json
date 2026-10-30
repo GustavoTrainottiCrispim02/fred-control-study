@@ -1,0 +1,17 @@
+{
+  "stage": "exploratory development; no independent evaluation",
+  "primary_runs": 22,
+  "unique_closed_loop_runs": 26,
+  "extra_sensitivity_runs": 4,
+  "main_filter_tau_s": 0.2,
+  "main_tau_chosen_before_results": true,
+  "PI_gains_retuned": false,
+  "baseline_settings_sha256": "8aa306f9c7415cd7a92e729ed398f14fa346f7357a870671ba928ad17e68fe3a",
+  "protocol_sha256": "cd4603b53703ca1dbfd1cda30a5277d7631038609c13ebd5939736a9cae43f1b",
+  "stress_config_sha256": "5ec2a480e061ccc1061b732edadd7790e182b94aaa8a9ea07047de5b430c53aa",
+  "analysis_code_sha256": {
+    "stress_experiments.py": "6dca4a5134e613654814569b7ad88596c6f173d352a5fe3a195c531bfec291f8",
+    "metrics.py": "b15af4f8e1b9b3124c7c8c0db9f75ecc21c02bff28088662f6fb812cf1d9b7d7"
+  },
+  "runtime_s": 5.1025338030003695
+}

@@ -1,0 +1,13 @@
+{
+  "simulated": true,
+  "extension": "optional fixed-design virtual sensor; original 05 unchanged",
+  "probe_plant_runs": 24,
+  "downstream_plant_runs": 72,
+  "total_plant_runs": 96,
+  "seeds_per_scenario": 6,
+  "frozen_at_utc": "2026-10-30T04:13:53.684634+00:00",
+  "virtual_sensor_freeze_sha256": "4db7f3db98f79d56bca80e013dc3a2ff478e9adfd029b5e3639784bb1c12e290",
+  "gains_or_estimator_retuned": false,
+  "learned_model_fitted": false,
+  "runtime_s": 20.949609504000364
+}

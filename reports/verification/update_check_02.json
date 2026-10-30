@@ -1,0 +1,10 @@
+{
+  "successful_update": true,
+  "completed_notebooks_00_01_preserved": true,
+  "environment_and_git_preserved": true,
+  "payload_hashes_match": true,
+  "backup_bytes_match_original": true,
+  "conflict_rejected_before_writes": true,
+  "idempotent_reapplication": true,
+  "context": "temporary host copies of milestone-01 bundle; not user Mac"
+}

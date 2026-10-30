@@ -1,0 +1,17 @@
+{
+  "study_stage": "development only; no independent evaluation",
+  "selected_kp": 0.5,
+  "selected_ki_per_s": 0.125,
+  "antiwindup_per_s": 2.0,
+  "mean_objective": 0.02167835391470802,
+  "searched_candidates": 25,
+  "tuning_runs": 75,
+  "winner_on_grid_edge": true,
+  "protocol_sha256": "6ceef0a1aec310441b59d4e8caa711a098ed99cdab49989693362f4efbcf0d66",
+  "development_config_sha256": "3e4cdb1fd95ac21458741dd258ff56c5a7b9b164d65149ff0a5bae588faedcc8",
+  "analysis_code_sha256": {
+    "experiments.py": "b04f0cec36f1e3afb76ad9ec6108178730299c4d7be0a32a8a900cf04bc1c074",
+    "metrics.py": "b15af4f8e1b9b3124c7c8c0db9f75ecc21c02bff28088662f6fb812cf1d9b7d7"
+  },
+  "runtime_s": 15.538727473999643
+}

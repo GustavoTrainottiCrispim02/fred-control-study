@@ -1,0 +1,11 @@
+{
+  "notebook": "01_physics_and_operating_point.ipynb",
+  "source_sha256": "fc697037dbbdc76cb3d7d62df3f0044b69bdcd5770a20b4dc832ab61bf94652c",
+  "execution_mode": "new process and fresh in-process ipykernel",
+  "standard_zmq_kernel_checked": false,
+  "code_cells_executed": 11,
+  "plot_count": 3,
+  "notebook_runtime_seconds": 1.7219468120001693,
+  "notebook_errors": 0,
+  "scope": "environment/equilibrium/simulator verification or development comparison; no physical validation"
+}

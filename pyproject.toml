@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fred-control-study"
+version = "0.1.0"
+description = "Reduced-order fiber-diameter simulation study: initial environment milestone"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["jupyterlab", "ipykernel", "pytest", "nbclient", "nbformat"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
