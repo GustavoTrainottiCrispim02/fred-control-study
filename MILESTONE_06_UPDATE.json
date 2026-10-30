@@ -13,27 +13,27 @@
     {
       "path": "README.md",
       "old_sha256": "40dffc2ac211be469de8ce76bb58b70dadd291a052d0685cfc5879c5a816f97f",
-      "new_sha256": "b64a96211f49ab241b19a70a010ccf16d62f0e1c1a7de00a5dbaee778eb43225"
+      "new_sha256": "86ea19cd9444b1982201f475642e1fdb7f465d7d9ec08f36cdee3e78ecb05850"
     },
     {
       "path": "PROJECT_CONTEXT.md",
       "old_sha256": "1f84509cd3612482d80f6b40498ed0fc1c8cb1ca484befef8e461c15b808cc0c",
-      "new_sha256": "f1218fb8fad0affdf668c4286ec1fb69dd5040052d92a46c91b2bef7d77609d0"
+      "new_sha256": "9adb8a6c8968c986e6cc14279e4420439f7f1e84d988c305a8111c232a79adb2"
     },
     {
       "path": "NEXT_STEPS.md",
       "old_sha256": "92e292a207c29ea80c6e622638c6da95e3c6b369a9d263ca8487093a8a15c27d",
-      "new_sha256": "c06b4f506b6a51b4a9808f57e41136d4d9fb96fb48e5995b463cb5cd7e3c1386"
+      "new_sha256": "2c1a3b90fc9997d282a3eb96a37d1f5bd23e89c9ce488a48fe5678ab187368f9"
     },
     {
       "path": "DECISIONS.md",
       "old_sha256": "2c3b972fd9cc9b9b99a8fab32200faa6a755730e36d0c2214867e4e9b6bfe4a1",
-      "new_sha256": "3135f0499637a51c077a253a80343849dafa68b899bcf990ca271ae44e9558b8"
+      "new_sha256": "5f86105b2286b43a1eca4eae1c94d1ea61eda937c9ce8d3ff802022261f90d3e"
     },
     {
       "path": "RESEARCH_LOG.md",
       "old_sha256": "a76c1858be16827a89d9844eb9fcc272f998ad018156ec8af545f6d4019473d4",
-      "new_sha256": "e0c0a3e5640758d132ea0f9a665b08bd9049c68f2fa7a042fd3e90ec0294e91b"
+      "new_sha256": "90abd91b5ed55c2c1243f29575c194d4fef4e58b1656b6353687364d7fbef23c"
     },
     {
       "path": "scripts/check_notebooks_inprocess.py",
@@ -73,7 +73,7 @@
     {
       "path": "GITHUB_PUBLISH.md",
       "old_sha256": null,
-      "new_sha256": "69099fccf2909f151069bd4513d9eeab84d9767a07520460bec4b25835eb062a"
+      "new_sha256": "daf0b017a4073ccfe7ba325b3230ccd36e18acbaf73e7ff0cb79af9767db0d84"
     },
     {
       "path": "docs/VIRTUAL_SENSOR_PROTOCOL.md",
@@ -123,7 +123,7 @@
     {
       "path": "reports/VERIFICATION_06.md",
       "old_sha256": null,
-      "new_sha256": "5dea1c023b0726d9dc3543e1b85ac0feb77927138f0918622eca41711588fbb6"
+      "new_sha256": "e9bd87d0d13174ec60168315b7ef947401b872ce0fc440a8bebbb6a6e01a4f2e"
     },
     {
       "path": "reports/verification/06_virtual_sensor_optional_execution_linux.json",

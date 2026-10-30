@@ -72,3 +72,7 @@
 - Keep nominal Q/design lags under mismatch, approximate prior control interval with the preceding callback command, and cap validity at age 1.0 s after an accepted raw anchor. These are analyst assumptions, not covariance-based uncertainty.
 - Preserve mixed downstream effects and all 72 regulation failures despite probe error reductions; over-age has zero coverage/undefined estimator RMSE. No retrospective setting change.
 - Verify GitHub identity through the connected account; prepare a local commit/bundle and private publishing instructions. Connector does not expose repository creation; host gh unavailable. No unverified remote/push claim, no overwriting existing Mac history/remotes.
+
+## 2026-10-30 — Private GitHub publication completed
+
+After explicit browser approval and a user-requested secure sign-in retry, created PRIVATE https://github.com/GustavoTrainottiCrispim02/fred-control-study. Used the connector for supported file/object/commit/ref operations. Published all 321 prepared files on main in snapshot commit 00c5cb16fa978e4caf9b3c0d01b7598439032306, whose tree exactly matches the local prepared snapshot. Follow-up notes distinguish this completed remote state from earlier pending-status artifacts. No credential material, .venv, cache or local backup was committed. Mac working files/history remain uninspected/unmodified. No public release, license or deployment was selected.
